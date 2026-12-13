@@ -5,7 +5,7 @@
 <!-- RECENT_REPOS:START -->
 | Repository | Description | Last push (UTC+8) |
 | --- | --- | --- |
-| [matinee](https://github.com/jeblove/matinee) | 影院场次开放购票提醒 | 2026-12-12 |
+| [matinee](https://github.com/jeblove/matinee) | 影院场次开放购票提醒 | 2026-12-13 |
 | [egress_guard](https://github.com/jeblove/egress_guard) | 面向 Mihomo / OpenClash 与 Sub-Store 的旁路 AI 出口探测、智能加权选优与防泄露无感热切换守卫 | 2026-12-07 |
 | [ha-china-broadnet](https://github.com/jeblove/ha-china-broadnet) | Home Assistant custom integration for China Broadnet (中国广电). Monitor account balance, mobile data usage, and plan allowances. | 2026-12-07 |
 | [ikuai-usb-wan-auto](https://github.com/jeblove/ikuai-usb-wan-auto) | Automatically detect and rebind USB tethering network interfaces to iKuai WAN ports. | 2026-10-26 |
